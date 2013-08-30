@@ -2,7 +2,7 @@
 We tried to keep iobio urls as close to their command line counter-parts as possible. This was done to ensure that all commands could be expressed as iobio urls and to make it as easy as possible to convert a command to an iobio url.  
 
 ## A single webservice
-In its simplest a command can be converted to an iobio url in 3 steps. (1) Replacing the program name with the webservice url (e.g. freebayes with http://freebayes.iobio.io). (2) Adding the options and arguments to the 'cmd' url parameter (e.g. http://freebayes.iobio.io?cmd=insert options and arguments). (3) Url encoding that string. Here's an example.
+In its simplest a command can be converted to an iobio url in 3 steps. (1) Replacing the program name with the webservice url (e.g. freebayes with http://freebayes.iobio.io). (2) Adding the options and arguments to the 'cmd' url parameter (e.g. http://freebayes.iobio.io?cmd=insert-options-and-arguments). (3) Url encoding that string. Here's an example.
 
     // command line
     // tabix -h http://s3.amazonaws.com/1000genomes/release/20101123/interim_phase1_release/ALL.chr2.phase1.projectConsensus.genotypes.vcf.gz 2:4000000-4050000
