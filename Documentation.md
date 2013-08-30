@@ -13,7 +13,7 @@ In its simplest a command can be converted to an iobio url in 3 steps. (1) Repla
     var url = "http://tabix.iobio.io?cmd=" + command;
     // can't have spaces in url so urlEncode and we're done
     url = encodeURI(url);
-    // > http://tabix.iobio.io/?cmd=-h%20'http://s3.amazonaws.com/1000genomes/release/20101123/interim_phase1_release/ALL.chr2.phase1.projectConsensus.genotypes.vcf.gz'%202:4000000-4050000
+    // > http://tabix.iobio.io/?cmd=-h%20http://s3.amazonaws.com/1000genomes/release/20101123/interim_phase1_release/ALL.chr2.phase1.projectConsensus.genotypes.vcf.gz%202:4000000-4050000
 
 ## Optional url parameters
 iobio supports several optional url parameters in addition to the required 'cmd' url parameter.
