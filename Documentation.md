@@ -20,7 +20,7 @@ iobio supports several optional url parameters in addition to the required 'cmd'
 * protocol = websocket | http - this determines how data is transfered between iobio webservices for urls with multiple webservices
 * binary = false | true.  At the moment we are using socket.io under the covers to manage the websocket connections. One draw back of socket.io is it's lack of support of binary data. Because of this we have to explicitly tell iobio when we are passing binary data.
 * event = string - this allows a custom event to be created when emitting a url request to an iobio webservice via websockets. The default event is results. This allows for the responses of multiple requests to the same webservice to be handled be different callbacks
-* format = string - many webservices allow for it's response format to be determined. For example tabix.iobio.io supports json. [Example](http://tabix.iobio.io/?cmd=-h%20'http://s3.amazonaws.com/1000genomes/release/20101123/interim_phase1_release/ALL.chr2.phase1.projectConsensus.genotypes.vcf.gz'%202:4000000-4050000&format=json&parseByLine=true)
+* format = string - many webservices allow for it's response format to be determined. For example tabix.iobio.io supports json. [Example](http://tabix.iobio.io/?cmd=-h%20http://s3.amazonaws.com/1000genomes/release/20101123/interim_phase1_release/ALL.chr2.phase1.projectConsensus.genotypes.vcf.gz%202:4000000-4050000&format=json&parseByLine=true)
 *parseByLine = false | true - by default data is streamed in non-constant sized chunks. However, sometimes it is desirable for the data to be sent line by line. This is useful when using some response formats such as json.
 
 ## Multiple webservices
