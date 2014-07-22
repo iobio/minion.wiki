@@ -1,4 +1,3 @@
-# Local iobio setup guide
 This document will show you how to download and install all components needed to run bam.iobio.io locally. Running bam.iobio.io locally may be desirable for analyzing sensitive medical data.
 
 OS: This document was generated using Ubuntu Server 14.04 LTS on a clean aws instance.
@@ -69,3 +68,5 @@ OS: This document was generated using Ubuntu Server 14.04 LTS on a clean aws ins
    1. Edit ./bam.iobio.io/js/bam.iobio.js/bam.iobio.js line 26 and replace ws://bamtools.iobio.io with the ip address of your locally running web service. For example if testing and want to run on localhost you would replace with ws://0.0.0.0:7030. The port (7030) is the default port for the bamtools webservice.
    2. Do this for all 5 webservices. The correct port for each can be found by looking at the webservice config file (e.g. ./iobio/services/bamtoolsServer.js) line 20.
 
+
+Thats it. Should be working
