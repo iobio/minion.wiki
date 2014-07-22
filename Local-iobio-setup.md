@@ -69,4 +69,4 @@ OS: This document was generated using Ubuntu Server 14.04 LTS on a clean aws ins
    2. Do this for all 5 webservices. The correct port for each can be found by looking at the webservice config file (e.g. ./iobio/services/bamtoolsServer.js) line 20.
 
 
-Thats it. Should be working
+<b>Done!</b> Go to the url for bam.iobio that you are running on your own server and it should work.
