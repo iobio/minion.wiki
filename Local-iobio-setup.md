@@ -1,7 +1,7 @@
 # Local iobio setup guide
 This document will show you how to download and install all components needed to run bam.iobio.io locally. Running bam.iobio.io locally may be desirable for analyzing sensitive medical data.
 
-OS: Ubuntu Server 14.04 LTS (HVM
+OS: This document was generated using Ubuntu Server 14.04 LTS on a clean aws instance.
 
 ## Setup iobio
 1. Update apt-get - sudo apt-get update
