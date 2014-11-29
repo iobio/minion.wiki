@@ -48,6 +48,8 @@ OS: This document was generated using Ubuntu Server 14.04 LTS on a clean aws ins
    6. Add export BAMTOOLS=”PATH_TO_BAMTOOLS_DIRECTORY(NOT_EXECUTABLE)” in the ~/.profile file
    7. Reload profile – source ~/.profile
    8. Make
+   9. Go to ./iobio/bin directory
+   10. Create link to executable - ln –s ../tools/bamstatsAlive/bamstatsAlive bamstatsAlive
 
 ## Setup web services
 1. Cd ./iobio 
