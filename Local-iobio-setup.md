@@ -22,7 +22,7 @@ OS: This document was generated using Ubuntu Server 14.04 LTS on a clean aws ins
    3. cd bamtools
    4. mkdir build
    5. cd build
-   6. cmake ../
+   6. cmake -DEnableNodeJS=true ../
    7. make
    8. go iobio/bin directory – cd ../../../bin
    9. create link to executable in bin directory - ln -s ../tools/bamtools/bin/bamtools bamtools
