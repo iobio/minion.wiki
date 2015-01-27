@@ -12,6 +12,7 @@ OS: This document was generated using Ubuntu Server 14.04 LTS on a clean aws ins
 7. Change directory to iobio - cd iobio
 8. Install express node module - npm install express
 9. Install binaryjs node module - npm install binaryjs
+10. Install ejs node module - npm install ejs
 
 ## Setup iobio web services that bam.iobio uses:
 1. Make ./iobio/tools directory – mkdir tools
