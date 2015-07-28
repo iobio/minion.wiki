@@ -22,8 +22,16 @@ bamiobio:
 ```
 or using a shell script without docker-compose
 ```sh
-$ docker run -d --name data -v /mnt/storage:/usr/share/nginx/html:ro nginx
-$ docker run -d --name bamiobio --link data:data -p 8000:80 -e PUB_HOSTNAME=bam.iobio.local -e PUB_HTTP_PORT=8000 qiaoy/iobio-bundle.bam-iobio
+#!/bin/bash
+docker run --name data \
+    -v /mnt/storage:/usr/share/nginx/html:ro \
+    -d nginx
+
+docker run --name bamiobio \
+    --link data:data -p 8000:80 \
+    -e PUB_HOSTNAME=bam.iobio.local \
+    -e PUB_HTTP_PORT=8000 \
+    -d qiaoy/iobio-bundle.bam-iobio
 ```
 
 If your files are already accessibly over http, or you are planning on using the local file feature only, you can omit the nginx container and the linking, i.e.:
@@ -39,7 +47,12 @@ bamiobio:
 ```
 or using a shell script without docker-compose
 ```sh
-$ docker run -d --name bamiobio -p 8000:80 -e PUB_HOSTNAME=bam.iobio.local -e PUB_HTTP_PORT=8000 qiaoy/iobio-bundle.bam-iobio
+#!/bin/bash
+docker run \
+    --name bamiobio -p 8000:80 \
+    -e PUB_HOSTNAME=bam.iobio.local \
+    -e PUB_HTTP_PORT=8000 \
+    -d qiaoy/iobio-bundle.bam-iobio
 ```
 Some explanations:
 * `volumes: /mnt/storage:/usr/share/nginx/html:ro` maps the local directory `/mnt/storage` into the www-root of the nginx service, so that files inside the directory can be accessed via http from within the bam.iobio bundle container
