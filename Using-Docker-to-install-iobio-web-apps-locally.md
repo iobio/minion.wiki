@@ -20,7 +20,27 @@ bamiobio:
     PUB_HOSTNAME: bam.iobio.local
     PUB_HTTP_PORT: 8000
 ```
+or using a shell script without docker-compose
+```sh
+$ docker run -d --name data -v /mnt/storage:/usr/share/nginx/html:ro nginx
+$ docker run -d --name bamiobio --link data:data -p 8000:80 -e PUB_HOSTNAME=bam.iobio.local -e PUB_HTTP_PORT=8000 qiaoy/iobio-bundle.bam-iobio
+```
 
+If your files are already accessibly over http, or you are planning on using the local file feature only, you can omit the nginx container and the linking, i.e.:
+
+```yaml
+bamiobio:
+  image: qiaoy/iobio-bundle.bam-iobio
+  ports:
+    - "8000:80"
+  environment:
+    PUB_HOSTNAME: bam.iobio.local
+    PUB_HTTP_PORT: 8000
+```
+or using a shell script without docker-compose
+```sh
+$ docker run -d --name bamiobio -p 8000:80 -e PUB_HOSTNAME=bam.iobio.local -e PUB_HTTP_PORT=8000 qiaoy/iobio-bundle.bam-iobio
+```
 Some explanations:
 * `volumes: /mnt/storage:/usr/share/nginx/html:ro` maps the local directory `/mnt/storage` into the www-root of the nginx service, so that files inside the directory can be accessed via http from within the bam.iobio bundle container
 * `ports: -"8000:80"` defines port mapping of 8000 on the host to 80 inside the container. The web app is always served on port 80 inside the container. You can, however, choose a different port (e.g. 80) on the host side, but make sure you also change the `PUB_HTTP_PORT`
