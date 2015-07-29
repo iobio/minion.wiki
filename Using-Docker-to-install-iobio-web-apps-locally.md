@@ -80,3 +80,23 @@ bamiobio:
     - "server.iobio:127.0.0.1"
 ```
 This ensures that when the client connects to the service, `http://server.iobio/` resolves to `http://x.x.x.x/`, but when a service connects to another service, `http://server.iobio` resolves to `http://127.0.0.1`. Because within the container the reverse proxy always listens on port 80, `PUB_HTTP_PORT` has to be 80 as well.
+
+## vcf.iobio
+The bundle image is made in a very similar way as bam.iobio, thus it is only necessary to change the image name in the `docker-compose.yml` file or the shell script. 
+
+```yaml
+data:
+  image: nginx
+  volumes: /mnt/storage:/usr/share/nginx/html:ro
+bamiobio:
+  image: qiaoy/iobio-bundle.vcf-iobio
+  links:
+    - data
+  ports:
+    - "8000:80"
+  environment:
+    PUB_HOSTNAME: vcf.iobio.local
+    PUB_HTTP_PORT: 8000
+```
+
+The vcf files need to be bgzipped and indexed by tabix(now part of [htslib](http://www.htslib.org)) for vcf.iobio to load. The discussion on special cases for bam.iobio also applies here.
