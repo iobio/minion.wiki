@@ -1,6 +1,6 @@
 # IOBIO Local Install Via Docker
 
-To facilitate local installation of iobio web apps, as well as the backend services, We have created several docker images so that the process is greatly simplified and can now be completed with just a few commands. Depending on your particular needs and infrastructure design, docker based installation can be done in several modes. The the following sessions, each of these modes are discussed in respect to particular apps.
+To facilitate local installation of iobio web apps, as well as the backend services, We have created several docker images so that the process is greatly simplified and can now be completed with just a few commands. Depending on your particular needs and infrastructure design, docker based installation can be done in several modes. In the following sessions, each of these modes are discussed in respect to particular apps.
 
 ## bam.iobio
 
