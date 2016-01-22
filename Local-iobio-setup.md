@@ -1,3 +1,5 @@
+# This document is old and no longer supported. Please use the [docker setup instructions](http://iobio.io/2015/07/05/install-locally-via-docker/)
+
 This document will show you how to download and install all components needed to run bam.iobio.io locally. Running bam.iobio.io locally may be desirable for analyzing sensitive medical data.
 
 OS: This document was generated using Ubuntu Server 14.04 LTS on a clean aws instance.
